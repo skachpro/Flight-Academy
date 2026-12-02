@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Academy - Letecká akadémia | výcvik pilotov a letecké kurzy</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <meta name="description"
+        content="Profesionálna letecká akadémia: výcvik pilotov od úplných začiatkov až po získanie obchodnej licencie. Moderný letecký park, certifikovaní inštruktori a letové simulátory.">
+    <meta name="keywords"
+        content="flight academy, výcvik pilotov, letecká škola, pilotné kurzy, pilotný preukaz, letecká akadémia">
+    <meta name="author" content="Kush Oleksandr">
+    <meta name="robots" content="index, follow">
+    <!-- Validitu skontroluješ pomocou online validatorov, uploudniš na github -->
+</head>
+
+<body>
+    <!-- Komentáre -->
+    <section class="visible" id="full-screen-question">
+        <p>Use full screen mode<br>for better Expirience?</p>
+        <span>
+            <button class="full-screen-btn" id="accept-screen-mode">accept</button>
+            <button class="full-screen-btn" id="decline-screen-mode">decline</button>
+        </span>
+    </section>
+    <section id="starting-screen">
+        <div id="starting-screen-bg">
+            <div id="progress-bar">
+                <span></span>
+
+            </div>
+            <div class="flying-section">
+                <p>
+                    <span id="hero-word1" class="hero-word">Let`s</span><br>
+                    <span id="hero-word2" class="hero-word">Get</span><br>
+                    <span id="hero-word3" class="hero-word">Started</span>
+                </p>
+                <button id="get-started-btn" disabled>
+                </button>
+            </div>
+            <img id="cloud1" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud2" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud3" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud4" class="cloud" src="./img/cloud1.png" alt="">
+        </div>
+    </section>
+    <div id="logo-cutscene" class="hidden-bottom">
+        <span class="parallax-layer"></span>
+        <img class="plane-scene-img plane-hiden-scene" data-active="true" id="plane1-img" src="./img/plane1.png" alt="">
+        <span class="logo">Flight <strong>Academy</strong></span>
+        <ul class="plane-switcher-box">
+            <li data-order="1" class="plane-switch plane-switch--checked"></li>
+            <li data-order="2" class="plane-switch"></li>
+            <li data-order="3" class="plane-switch"></li>
+            <li data-order="4" class="plane-switch"></li>
+            <svg class="" id="pointer" width="26px" height="27px" viewBox="0 0 16 17" version="1.1"
+                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-302.000000, -93.000000)">
+                        <g id="pointinghand" transform="translate(302.000000, 93.000000)">
+                            <path
+                                d="M3.3315,12.3799 C3.0475,12.0209 2.7025,11.2869 2.0885,10.3959 C1.7405,9.8919 0.8775,8.9429 0.6205,8.4609 C0.3975,8.0349 0.4215,7.8439 0.4745,7.4909 C0.5685,6.8629 1.2125,6.3739 1.8995,6.4399 C2.4185,6.4889 2.8585,6.8319 3.2545,7.1559 C3.4935,7.3509 3.7875,7.7299 3.9645,7.9439 C4.1275,8.1399 4.1675,8.2209 4.3415,8.4529 C4.5715,8.7599 4.6435,8.9119 4.5555,8.5739 C4.4845,8.0779 4.3685,7.2309 4.2005,6.4819 C4.0725,5.9139 4.0415,5.8249 3.9195,5.3889 C3.7905,4.9249 3.7245,4.5999 3.6035,4.1079 C3.5195,3.7599 3.3685,3.0489 3.3275,2.6489 C3.2705,2.1019 3.2405,1.2099 3.5915,0.7999 C3.8665,0.4789 4.4975,0.3819 4.8885,0.5799 C5.4005,0.8389 5.6915,1.5829 5.8245,1.8799 C6.0635,2.4139 6.2115,3.0309 6.3405,3.8409 C6.5045,4.8719 6.8065,6.3029 6.8165,6.6039 C6.8405,6.2349 6.7485,5.4579 6.8125,5.1039 C6.8705,4.7829 7.1405,4.4099 7.4785,4.3089 C7.7645,4.2239 8.0995,4.1929 8.3945,4.2539 C8.7075,4.3179 9.0375,4.5419 9.1605,4.7529 C9.5225,5.3769 9.5295,6.6519 9.5445,6.5839 C9.6305,6.2079 9.6155,5.3549 9.8285,4.9999 C9.9685,4.7659 10.3255,4.5549 10.5155,4.5209 C10.8095,4.4689 11.1705,4.4529 11.4795,4.5129 C11.7285,4.5619 12.0655,4.8579 12.1565,4.9999 C12.3745,5.3439 12.4985,6.3169 12.5355,6.6579 C12.5505,6.7989 12.6095,6.2659 12.8285,5.9219 C13.2345,5.2829 14.6715,5.1589 14.7265,6.5609 C14.7515,7.2149 14.7465,7.1849 14.7465,7.6249 C14.7465,8.1419 14.7345,8.4529 14.7065,8.8269 C14.6755,9.2269 14.5895,10.1309 14.4645,10.5689 C14.3785,10.8699 14.0935,11.5469 13.8125,11.9529 C13.8125,11.9529 12.7385,13.2029 12.6215,13.7659 C12.5035,14.3279 12.5425,14.3319 12.5195,14.7309 C12.4965,15.1289 12.6405,15.6529 12.6405,15.6529 C12.6405,15.6529 11.8385,15.7569 11.4065,15.6879 C11.0155,15.6249 10.5315,14.8469 10.4065,14.6089 C10.2345,14.2809 9.8675,14.3439 9.7245,14.5859 C9.4995,14.9689 9.0155,15.6559 8.6735,15.6989 C8.0055,15.7829 6.6195,15.7299 5.5345,15.7189 C5.5345,15.7189 5.7195,14.7079 5.3075,14.3609 C5.0025,14.1019 4.4775,13.5769 4.1635,13.3009 L3.3315,12.3799 Z"
+                                id="cursor" fill="#FFFFFF"></path>
+                            <path
+                                d="M3.3315,12.3799 C3.0475,12.0209 2.7025,11.2869 2.0885,10.3959 C1.7405,9.8919 0.8775,8.9429 0.6205,8.4609 C0.3975,8.0349 0.4215,7.8439 0.4745,7.4909 C0.5685,6.8629 1.2125,6.3739 1.8995,6.4399 C2.4185,6.4889 2.8585,6.8319 3.2545,7.1559 C3.4935,7.3509 3.7875,7.7299 3.9645,7.9439 C4.1275,8.1399 4.1675,8.2209 4.3415,8.4529 C4.5715,8.7599 4.6435,8.9119 4.5555,8.5739 C4.4845,8.0779 4.3685,7.2309 4.2005,6.4819 C4.0725,5.9139 4.0415,5.8249 3.9195,5.3889 C3.7905,4.9249 3.7245,4.5999 3.6035,4.1079 C3.5195,3.7599 3.3685,3.0489 3.3275,2.6489 C3.2705,2.1019 3.2405,1.2099 3.5915,0.7999 C3.8665,0.4789 4.4975,0.3819 4.8885,0.5799 C5.4005,0.8389 5.6915,1.5829 5.8245,1.8799 C6.0635,2.4139 6.2115,3.0309 6.3405,3.8409 C6.5045,4.8719 6.8065,6.3029 6.8165,6.6039 C6.8405,6.2349 6.7485,5.4579 6.8125,5.1039 C6.8705,4.7829 7.1405,4.4099 7.4785,4.3089 C7.7645,4.2239 8.0995,4.1929 8.3945,4.2539 C8.7075,4.3179 9.0375,4.5419 9.1605,4.7529 C9.5225,5.3769 9.5295,6.6519 9.5445,6.5839 C9.6305,6.2079 9.6155,5.3549 9.8285,4.9999 C9.9685,4.7659 10.3255,4.5549 10.5155,4.5209 C10.8095,4.4689 11.1705,4.4529 11.4795,4.5129 C11.7285,4.5619 12.0655,4.8579 12.1565,4.9999 C12.3745,5.3439 12.4985,6.3169 12.5355,6.6579 C12.5505,6.7989 12.6095,6.2659 12.8285,5.9219 C13.2345,5.2829 14.6715,5.1589 14.7265,6.5609 C14.7515,7.2149 14.7465,7.1849 14.7465,7.6249 C14.7465,8.1419 14.7345,8.4529 14.7065,8.8269 C14.6755,9.2269 14.5895,10.1309 14.4645,10.5689 C14.3785,10.8699 14.0935,11.5469 13.8125,11.9529 C13.8125,11.9529 12.7385,13.2029 12.6215,13.7659 C12.5035,14.3279 12.5425,14.3319 12.5195,14.7309 C12.4965,15.1289 12.6405,15.6529 12.6405,15.6529 C12.6405,15.6529 11.8385,15.7569 11.4065,15.6879 C11.0155,15.6249 10.5315,14.8469 10.4065,14.6089 C10.2345,14.2809 9.8675,14.3439 9.7245,14.5859 C9.4995,14.9689 9.0155,15.6559 8.6735,15.6989 C8.0055,15.7829 6.6195,15.7299 5.5345,15.7189 C5.5345,15.7189 5.7195,14.7079 5.3075,14.3609 C5.0025,14.1019 4.4775,13.5769 4.1635,13.3009 L3.3315,12.3799 L3.3315,12.3799 Z"
+                                id="cursor" stroke="#000000" stroke-width="0.75" stroke-linecap="round"
+                                stroke-linejoin="round">
+                            </path>
+                            <path d="M11.5664,12.7344 L11.5664,9.2754" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                            <path d="M9.5508,12.7461 L9.5348,9.2731" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                            <path d="M7.5547,9.3047 L7.5757,12.7307" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                        </g>
+                    </g>
+                </g>
+            </svg>
+        </ul>
+        <span id="planebtn-hover"></span>
+        <div data-visible="permanent" class="hidenPlaneBtn" id="btnPlane-header">
+            <svg viewBox="0 0 50 50" id="plane-next-btn">
+                <path d="M 0 50 L 50 50 Q 39 48 38 40 C 38 24 12 24 12 40 Q 11 48 0 50" fill="#FFFFFF"></path>
+                <path id="btn-arrow" d="M 30 30 L 35 35 L 40 30" fill="none" stroke="#000000"></path>
+            </svg>
+        </div>
+    </div>
+    <header class="hiden">
+        <nav>
+            <div id="nav-content">
+                <ul class="nav-list">
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contacts</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+                <span class="logo-box"><span class="logo">Flight <strong>Academy</strong></span></span>
+                <ul class="nav-list nav-list-icons">
+                    <li><a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white"
+                                class="bi bi-instagram" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" fill="white"
+                                class="bi bi-tiktok" viewBox="0 0 16 16">
+                                <path
+                                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white"
+                                class="bi bi-github" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <div class="header-content">
+            <div class="header-content-info">
+                <h1><strong>flight</strong> academy</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore cum eligendi, possimus lab</p>
+                <a id="header-btn" href="#">About Us</a>
+            </div>
+            <!-- <span id="plane_in_circle"></span> -->
+        </div>
+        <div id="plane_in_circle" class="header-content-image"></div>
+        <div id="plane-circle-box">
+            <ul class="planes-circle">
+            </ul>
+        </div>
+    </header>
+    <main></main>
+    <footer></footer>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
