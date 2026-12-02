@@ -225,3 +225,24 @@ planesIcons.forEach((icon) => {
     icon.style = `transform: translate(-50%, -50%) rotate(calc(360deg / ${planesIcons.length} * ${icon.dataset.i})) translateX(var(--radius)) rotate(90deg);`
 })
 //document.exitFullscreen()
+
+let logosSliderBox = document.querySelector(".logos-slider"),
+    logosList = ["aa.png", "airbus.webp", "boeing.webp", "qatar.webp", "saab.webp", "singapore.webp"]
+logosList.forEach((name) => {
+    let span = document.createElement("span")
+    span.className = "logos-slider-image"
+    span.style.mask = `url('.././img/${name}') no-repeat center / contain`
+    console.log(span)
+    logosSliderBox.append(span)
+})
+
+let logosLine = document.querySelector(".logos-slider"),
+    newLine = logosLine.cloneNode(true)
+console.log(newLine, newLine.childNodes)
+newLine.style.left = "-100%"
+logosSliderBox.parentElement.append(newLine)
+sleep(1000).then(() => {
+    document.querySelectorAll(".logos-slider").forEach((elem) => {
+        elem.classList.add("run")
+    })
+})
