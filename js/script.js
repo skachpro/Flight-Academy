@@ -19,7 +19,7 @@ let acceptFullBox = document.getElementById("full-screen-question"),
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
 
-for (let btn of acceptFullScreenBtns) {
+/* for (let btn of acceptFullScreenBtns) {
     btn.onclick = () => {
         if (btn.textContent === 'accept') {
             document.documentElement.requestFullscreen()
@@ -211,7 +211,7 @@ nexScreenAfterPlanesBtn.onclick = function () {
             })
         })
     })
-}
+} */
 
 let planesCircle = document.querySelector(".planes-circle")
 for (let y = 1; y <= 15; y++) {

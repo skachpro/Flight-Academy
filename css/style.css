@@ -744,9 +744,6 @@ nav .logo {
   opacity: .8;
 }
 
-#plane_in_circle:hover {
-  width: 50%;
-}
 
 #plane-circle-box {
   position: absolute;
@@ -763,6 +760,11 @@ nav .logo {
 
 :root {
   --radius: 100px
+}
+
+
+#plane_in_circle:hover {
+  width: calc(200px + 10%);
 }
 
 @media (min-width: 425px) {
@@ -791,8 +793,18 @@ nav .logo {
     height: 300px;
   }
 
+  #plane_in_circle:hover {
+    width: calc(300px + 10%);
+  }
+
   #full-screen-question {
     display: flex;
+  }
+  .header-content{
+    left: 10% !important;
+  }
+  .header-content-info {
+    width: 500px !important; 
   }
 
 }
@@ -815,6 +827,10 @@ nav .logo {
   #plane_in_circle {
     width: 500px;
     height: 500px;
+  }
+
+  #plane_in_circle:hover {
+    width: calc(500px + 10%);
   }
 
   .planes-circle li {
@@ -841,6 +857,11 @@ nav .logo {
   #plane_in_circle {
     width: 600px;
     height: 600px;
+  }
+
+
+  #plane_in_circle:hover {
+    width: calc(600px + 10%);
   }
 
   .planes-circle li {
@@ -893,13 +914,13 @@ header {
   width: 80%;
   height: 30%; */
   display: flex;
-  justify-content: space-between; 
+  justify-content: space-between;
   flex-direction: column;
   position: absolute;
-  left: 10%;
+  left: 15px;
   top: 50%;
   height: 50%;
-  transform: translate(-10%, -50%);
+  transform: translate(0, -50%);
 }
 
 .header-content-image {
@@ -911,7 +932,7 @@ header {
 }
 
 .header-content-info {
-  width: 500px;
+  width: 305px;
   justify-self: start;
 }
 
