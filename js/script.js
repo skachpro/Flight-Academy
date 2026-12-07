@@ -241,20 +241,15 @@ let zeroSlide = logosSliderBox.cloneNode(true)
 zeroSlide.dataset.num = 0
 logosSliderBox.parentElement.insertAdjacentElement("afterbegin", zeroSlide)
 
-// let duration = 100000,
-//     slide = document.querySelector(".logos-slider")
-// sleep(1000).then(() => {
-//     logosSliderBox.parentElement.querySelectorAll(".logos-slider").forEach((slide) => {
-//         slide.classList.add("run")
-//     })
-// })
-// const interval = function () {
-//     setTimeout(() => {
-//         logosSliderBox.parentElement.querySelectorAll(".logos-slider").forEach((slide) => {
-//             slide.classList.toggle("run")
-//         })
-//         interval()
-//     }, duration)
-// }
-// interval()
-
+let accordionBtns = document.querySelectorAll(".accordeon-heading")
+accordionBtns.forEach((btn) => {
+    btn.onclick = function () {
+        console.log(btn.parentElement, btn.parentElement.querySelector(".accordeon-caption"))
+        let openedAccord = document.querySelector(".accordeon-caption:not(.dn)")
+        console.log(openedAccord)
+        if (openedAccord !== null && openedAccord !== btn.parentElement.querySelector(".accordeon-caption")) {
+            openedAccord.classList.add("dn")
+        }
+        btn.parentElement.querySelector(".accordeon-caption").classList.toggle("dn")
+    }
+})
