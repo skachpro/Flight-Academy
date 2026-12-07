@@ -232,17 +232,29 @@ logosList.forEach((name) => {
     let span = document.createElement("span")
     span.className = "logos-slider-image"
     span.style.mask = `url('.././img/${name}') no-repeat center / contain`
-    console.log(span)
     logosSliderBox.append(span)
 })
 
-let logosLine = document.querySelector(".logos-slider"),
-    newLine = logosLine.cloneNode(true)
-console.log(newLine, newLine.childNodes)
-newLine.style.left = "-100%"
-logosSliderBox.parentElement.append(newLine)
-sleep(1000).then(() => {
-    document.querySelectorAll(".logos-slider").forEach((elem) => {
-        elem.classList.add("run")
-    })
-})
+logosSliderBox.dataset.num = 1
+
+let zeroSlide = logosSliderBox.cloneNode(true)
+zeroSlide.dataset.num = 0
+logosSliderBox.parentElement.insertAdjacentElement("afterbegin", zeroSlide)
+
+// let duration = 100000,
+//     slide = document.querySelector(".logos-slider")
+// sleep(1000).then(() => {
+//     logosSliderBox.parentElement.querySelectorAll(".logos-slider").forEach((slide) => {
+//         slide.classList.add("run")
+//     })
+// })
+// const interval = function () {
+//     setTimeout(() => {
+//         logosSliderBox.parentElement.querySelectorAll(".logos-slider").forEach((slide) => {
+//             slide.classList.toggle("run")
+//         })
+//         interval()
+//     }, duration)
+// }
+// interval()
+
