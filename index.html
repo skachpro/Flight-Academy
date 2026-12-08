@@ -144,7 +144,7 @@
             </ul>
         </div>
     </header>
-    <!-- <main> -->
+    <!-- <main>   -->
     <main class="dn"> 
         <div class="logos-slider-box">
             <div class="logos-slider"></div>
@@ -484,9 +484,45 @@
                     </tr>
                 </table>
             </div>
+            <hr class="hr-150 hiden">
         </section>
+        <div class="blok-s-formou">
+            <div class="blok-s-formou-content wrapper">
+                <h2 class="section-heading">Start Your Journey</h2>
+                <form id="journey_form" action="">
+                    <!-- Polia: Meno, Email, Textarea, Súhlas so spracovaním osobných údajov, Odoslať
+    Ošetrenie emailovej adresy
+    Súhlas so spracovaním osobných údajov
+    Redirect na thank you page
+    Validácia -->
+                    <span class="input-box">
+                        <label for="meno">Name</label>
+                        <input type="text" name="meno" id="meno">
+                    </span>
+                    <span class="input-box">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email">
+                    </span>
+                    <span class="input-box">
+                        <label for="textarea">Input some info</label>
+                        <textarea name="textarea" id="textarea"></textarea>
+                    </span>
+                    <span class="input-box checkbx">
+                        <input type="checkbox" name="suhlas_so_sprac_udajov" id="suhlas_so_sprac_udajov">
+                        <label for="suhlas_so_sprac_udajov">Agree with processing personal data</label>
+                    </span>
+                    <span id="submit-box">
+                        <input type="submit" id='submit' value="Send">
+                    </span>
+                </form>
+            </div>
+        </div>
     </main>
-    <footer></footer>
+    <footer class="dn">
+        <div class="footer-content wrapper">
+            <a id="copyright" href="https://github.com/skachpro/Flight-Academy">&copy; Oleksandr Kush</a>
+        </div>
+    </footer>
     <script src="./js/script.js"></script>
 </body>
 

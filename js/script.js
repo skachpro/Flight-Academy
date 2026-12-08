@@ -3,6 +3,7 @@ let acceptFullBox = document.getElementById("full-screen-question"),
     heroWords = document.querySelectorAll(".hero-word"),
     header = document.querySelector("header"),
     main = document.querySelector("main"),
+    footer = document.querySelector("footer"),
     introCutScene = document.querySelector("#starting-screen"),
     hero = document.querySelector(".flying-section"),
     heroLayout = document.querySelector("#starting-screen-bg"),
@@ -210,6 +211,7 @@ nexScreenAfterPlanesBtn.onclick = function () {
             sleep(100).then(() => {
                 header.classList.remove("hiden")
                 main.classList.remove("dn")
+                footer.classList.remove("dn")
                 document.exitFullscreen()
             })
         })
