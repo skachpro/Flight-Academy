@@ -234,7 +234,7 @@ let logosSliderBox = document.querySelector(".logos-slider"),
 logosList.forEach((name) => {
     let span = document.createElement("span")
     span.className = "logos-slider-image"
-    span.style.mask = `url('.././img/${name}') no-repeat center / contain`
+    span.style.mask = `url('./img/${name}') no-repeat center / contain`
     logosSliderBox.append(span)
 })
 
