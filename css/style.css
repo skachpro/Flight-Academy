@@ -634,6 +634,7 @@ nav:hover .nav-list {
   nav:hover .nav-list {
     opacity: 1;
   }
+
   .accordeon {
     grid-template-columns: 1fr 1fr !important;
   }
@@ -896,7 +897,7 @@ nav .logo {
 
 .planes-circle li {
   position: absolute;
-  background-image: url(.././img/cloud.svg);
+  background-image: url(.././img/plane.svg);
   background-size: cover;
   background-repeat: no-repeat;
   height: 20px;
@@ -1043,6 +1044,10 @@ main {
   gap: 40px;
 }
 
+.some-blocks .section-heading {
+  margin-bottom: 30px;
+}
+
 .section-heading {
   font-size: 36px;
   font-style: italic;
@@ -1073,6 +1078,15 @@ main {
   justify-content: space-between;
   margin-bottom: 30px;
   gap: 30px;
+}
+
+.block-of-paragraph .section-desc {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.block-of-paragraph p:last-child{
+  margin-bottom: 0;
 }
 
 .text-block-card {
@@ -1119,14 +1133,14 @@ main {
 }
 
 .text-block-card.druhy .text-block-img {
-  background-image:linear-gradient(rgba(0, 199, 255, .1), rgba(0, 199, 255, .5)), url(".././img/druhy-block-img.jpg");
+  background-image: linear-gradient(rgba(0, 199, 255, .1), rgba(0, 199, 255, .5)), url(".././img/druhy-block-img.jpg");
   height: 70%;
   background-position: 0 45%;
 }
 
 .text-block-card.treti .text-block-img {
   height: 40%;
-  background-image:linear-gradient(rgba(0, 199, 255, .1), rgba(0, 199, 255, .5)), url(".././img/treti-block-img.jpg");
+  background-image: linear-gradient(rgba(0, 199, 255, .1), rgba(0, 199, 255, .5)), url(".././img/treti-block-img.jpg");
   background-position: 0 45%;
 }
 
@@ -1164,7 +1178,7 @@ main {
     background-position: center 30%;
   }
 
-  .text-block-card.treti .text-block-img{
+  .text-block-card.treti .text-block-img {
     height: 70%;
   }
 
@@ -1195,7 +1209,7 @@ main {
 
 @media (max-width: 425px) {
   .accordeon {
-    grid-template-columns: 1fr!important;
+    grid-template-columns: 1fr !important;
   }
 }
 
@@ -1265,65 +1279,27 @@ main {
   display: none !important;
 }
 
-.accordeon-item:has(> .accordeon-caption.dn) .accordeon-btn::after{
+.accordeon-item:has(> .accordeon-caption.dn) .accordeon-btn::after {
   transform: translate(-50%, calc(-50% - 3.75px)) rotate(135deg) !important;
 }
 
-.propositons {
-  display: flex;
-  align-items: center;
-  gap: 40px;
+.propositons h3 {
+  margin-bottom: 50px;
 }
-
-.prop-switchers {
-  display: flex;
-  flex-direction: column;
-  /* border: 1px solid rgba(0, 199, 255, 1); */
-  border-radius: 50px;
-  /* background: rgba(0, 199, 255, .1); */
-  padding: 5px;
-  gap: 20px;
-  width: 50px;
-}
-
-.prop-switchers span {
-  position: relative;
-  width: 50px;
-  height: 50px;
-  background: #fff;
-  box-sizing: border-box;
-  border: 1px solid rgba(0, 199, 255, 1);
-  border-radius: 50px;
-  transition: .3s;
-  cursor: pointer;
-}
-
-.prop-switchers span:hover {
-  background: rgba(0, 199, 255, .1);
-}
-
-.prop-switchers span::after {
-  position: absolute;
-  content: "";
-  left: 50%;
-  top: 50%;
-  width: 15px;
-  height: 15px;
-  border: 2px solid #889599;
-  border-left: none;
-  border-bottom: none;
-  transform: translate(-50%, calc(-50% + 3.75px)) rotate(-45deg);
-}
-
-.prop-switchers .switch-next::after {
-  transform: translate(-50%, calc(-50% - 3.75px)) rotate(135deg);
-}
-
 
 .prop-cards {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  margin-bottom: 80px;
   gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .prop-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 }
 
 .prop-card {
@@ -1339,16 +1315,108 @@ main {
 }
 
 .prop-card-image {
+  position: relative;
   background-color: #000;
   border-radius: 50px 0 0 50px;
   width: 40%;
   height: 100%;
+  overflow: hidden;
   transition: 1s;
+}
+
+
+#ground-school {
+  background-color: #889599;
+}
+
+#ground-school::after {
+  position: absolute;
+  content: "";
+  left: 50%;
+  top: 50%;
+  width: 200%;
+  height: 150%;
+  background-image: url(".././img/plane.svg");
+  background-size: 30px 30px;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+#student-pilot {
+  background-color: rgba(0, 199, 255, 1);
+}
+
+#student-pilot::after {
+  background-image: linear-gradient(#fff, #fff);
+}
+
+#ground-school::after,
+#executive-pilot::after,
+#elite-aviation::after,
+#flight-pro::after,
+#student-pilot::after {
+  position: absolute;
+  content: "";
+  left: 50%;
+  top: 50%;
+  width: 300%;
+  height: 150%;
+  /* background-image: linear-gradient(#fff, #fff); */
+  /* background-size: 30px 30px; */
+  mask-image: url(".././img/plane.svg");
+  mask-size: 30px 30px;
+  mask-repeat: space;
+  transition: 2s;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+@media (max-width: 425px) {
+
+  #ground-school::after,
+  #executive-pilot::after,
+  #elite-aviation::after,
+  #flight-pro::after,
+  #student-pilot::after {
+
+    transform: translate(-50%, -50%) rotate(-15deg);
+  }
+}
+
+#ground-school::after {
+  background-image: linear-gradient(rgba(0, 199, 255, 1), rgba(0, 199, 255, 1));
+}
+
+#flight-pro {
+  background: rgb(115, 255, 0);
+}
+
+#flight-pro::after {
+  background-image: linear-gradient(rgb(255, 47, 0), rgb(255, 47, 0));
+}
+
+#elite-aviation {
+  background: rgb(188, 0, 188);
+}
+
+#elite-aviation::after {
+  background-image: linear-gradient(rgba(0, 199, 255, 1), rgba(0, 199, 255, 1));
+}
+
+#executive-pilot {
+  background: rgb(255, 47, 0);
+}
+
+#executive-pilot::after {
+  background-image: linear-gradient(rgb(255, 242, 0), rgb(255, 242, 0));
+
+}
+
+.prop-card-image:hover::after {
+  transform: translate(-50%, -50%) rotate(-42deg) scale(1.1) !important;
 }
 
 /* .prop-card-image:hover {
   width: 60%;
-} */
+  } */
 
 .prop-info {
   display: flex;
@@ -1356,13 +1424,36 @@ main {
   justify-content: space-between;
   border-radius: 0 50px 50px 0;
   padding: 30px 30px 30px 0;
+  gap: 20px;
   width: 60%;
+}
+
+.prop-info-text {
+  position: relative;
+  height: 270px;
+  overflow-y: scroll;
+}
+
+.prop-info-text::-webkit-scrollbar {
+  display: none;
+}
+
+.prop-info-text-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(rgba(255, 255, 255, .1) 89%, rgba(255, 255, 255, .5) 90%, rgba(255, 255, 255, 1) 100%);
+  pointer-events: none;
+  transition: .5s;
 }
 
 .prop-info-heading {
   font-size: 36px;
+  margin: 0;
   color: rgba(0, 199, 255, 1);
-  
+
 }
 
 .figcaption-footer {
@@ -1376,12 +1467,12 @@ main {
 
 .card-btns {
   display: flex;
-  align-items: center;  
+  align-items: center;
   gap: 20px;
 }
 
 
-.card-btns> * {
+.card-btns>* {
   cursor: pointer;
 }
 
@@ -1420,7 +1511,7 @@ main {
   color: #889599;
   font-size: 24px;
   box-sizing: border-box;
-  font-style: italic; 
+  font-style: italic;
 }
 
 #lomitko {
@@ -1442,6 +1533,79 @@ main {
   color: rgba(0, 199, 255, 1);
 }
 
-.contr-prop .section-desc{
+.contr-prop .section-desc {
   margin-bottom: 100px;
+}
+
+.prop-cards-table {
+  border-collapse: collapse;
+  width: 100%;
+  /* border: 1px solid rgba(0, 199, 255, 1); */
+  border-radius: 25px;
+}
+
+.prop-cards-table tr:first-child {
+  background-color: rgba(0, 199, 255, 1);
+}
+
+.prop-cards-table tr:first-child th:first-child {
+  border-radius: 25px 0 0 0;
+  text-align-last: left;
+}
+
+.prop-cards-table tr:first-child th:last-child {
+  border-radius: 0 25px 0 0;
+  text-align: right;
+}
+
+.prop-cards-table th {
+  font-size: 24px;
+  color: #fff !important;
+  font-style: italic;
+}
+
+@media (max-width: 425px) {
+  .prop-cards-table th {
+    font-size: 18px;
+  }
+
+  .prop-cards-table th,
+  .prop-cards-table td {
+    font-size: 14px;  
+  }
+  .section-desc {
+    width: 100%;
+  }
+  .wrapper {
+    width: 90%;
+  }
+
+  .prop-info-heading {
+    margin-bottom: 10px !important;
+  }
+}
+
+.prop-cards-table th,
+.prop-cards-table td {
+  width: 50%;
+  padding: 20px 35px;
+  color: #889599;
+}
+
+.prop-cards-table td {
+  border: 1px solid rgba(0, 199, 255, 1);
+  box-sizing: border-box;
+}
+
+.prop-cards-table tr td:first-child {
+  border-left: none;
+}
+
+.prop-cards-table tr td:last-child {
+  border-right: none;
+  text-align: right;
+}
+
+.prop-cards-table tr:last-child td {
+  border-bottom: none;
 }

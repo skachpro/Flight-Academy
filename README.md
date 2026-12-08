@@ -24,11 +24,11 @@ Obrázky (1b)
 
 Tlačidlo s preklikom na inú stránku (1b) - <a> tag, ktorý je naštýlovaný ako button
 Odkaz na email a telefón (mailto: , tel: ) (1b)
-Zoznam (1b)
-Tabuľka (1b)
-Banner s textom (1b)
-Slideshow (Carousel) (1b)
-Akordeón (1b)
+Zoznam (1b) <!--  -->
+Tabuľka (1b) <!--  -->
+Banner s textom (1b) <!--  -->
+Slideshow (Carousel) (1b) <!--  -->
+Akordeón (1b) <!--  -->
 Alert (1b)
 
 KREATÍVNE (3b)
