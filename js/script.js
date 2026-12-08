@@ -2,6 +2,7 @@ let acceptFullBox = document.getElementById("full-screen-question"),
     acceptFullScreenBtns = document.querySelectorAll(".full-screen-btn"),
     heroWords = document.querySelectorAll(".hero-word"),
     header = document.querySelector("header"),
+    main = document.querySelector("main"),
     introCutScene = document.querySelector("#starting-screen"),
     hero = document.querySelector(".flying-section"),
     heroLayout = document.querySelector("#starting-screen-bg"),
@@ -19,7 +20,7 @@ let acceptFullBox = document.getElementById("full-screen-question"),
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
 
-/* for (let btn of acceptFullScreenBtns) {
+for (let btn of acceptFullScreenBtns) {
     btn.onclick = () => {
         if (btn.textContent === 'accept') {
             document.documentElement.requestFullscreen()
@@ -208,10 +209,12 @@ nexScreenAfterPlanesBtn.onclick = function () {
             header.style.display = "flex"
             sleep(100).then(() => {
                 header.classList.remove("hiden")
+                main.classList.remove("dn")
+                document.exitFullscreen()
             })
         })
     })
-} */
+}
 
 let planesCircle = document.querySelector(".planes-circle")
 for (let y = 1; y <= 15; y++) {
@@ -224,7 +227,7 @@ let planesIcons = planesCircle.querySelectorAll("*")
 planesIcons.forEach((icon) => {
     icon.style = `transform: translate(-50%, -50%) rotate(calc(360deg / ${planesIcons.length} * ${icon.dataset.i})) translateX(var(--radius)) rotate(90deg);`
 })
-//document.exitFullscreen()
+
 
 let logosSliderBox = document.querySelector(".logos-slider"),
     logosList = ["aa.png", "airbus.webp", "boeing.webp", "qatar.webp", "saab.webp", "singapore.webp"]

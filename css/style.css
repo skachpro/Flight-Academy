@@ -1268,3 +1268,16 @@ main {
 .accordeon-item:has(> .accordeon-caption.dn) .accordeon-btn::after{
   transform: translate(-50%, calc(-50% - 3.75px)) rotate(135deg) !important;
 }
+
+.prop-card {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  height: 500px;
+}
+
+.prop-card-image {
+  background-color: #000;
+  width: 100%;
+  height: 100%;
+}

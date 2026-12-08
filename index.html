@@ -22,7 +22,77 @@
 
 <body>
     <!-- Komentáre -->
-    <header style="display: flex;"> <!-- <header class="hiden"> -->
+    <section class="visible" id="full-screen-question">
+        <p>Use full screen mode<br>for better Expirience?</p>
+        <span>
+            <button class="full-screen-btn" id="accept-screen-mode">accept</button>
+            <button class="full-screen-btn" id="decline-screen-mode">decline</button>
+        </span>
+    </section>
+    <section id="starting-screen">
+        <div id="starting-screen-bg">
+            <div id="progress-bar">
+                <span></span>
+
+            </div>
+            <div class="flying-section">
+                <p>
+                    <span id="hero-word1" class="hero-word">Let`s</span><br>
+                    <span id="hero-word2" class="hero-word">Get</span><br>
+                    <span id="hero-word3" class="hero-word">Started</span>
+                </p>
+                <button id="get-started-btn" disabled>
+                </button>
+            </div>
+            <img id="cloud1" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud2" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud3" class="cloud" src="./img/cloud1.png" alt="">
+            <img id="cloud4" class="cloud" src="./img/cloud1.png" alt="">
+        </div>
+    </section>
+    <div id="logo-cutscene" class="hidden-bottom">
+        <span class="parallax-layer"></span>
+        <img class="plane-scene-img plane-hiden-scene" data-active="true" id="plane1-img" src="./img/plane1.png" alt="">
+        <span class="logo">Flight <strong>Academy</strong></span>
+        <ul class="plane-switcher-box">
+            <li data-order="1" class="plane-switch plane-switch--checked"></li>
+            <li data-order="2" class="plane-switch"></li>
+            <li data-order="3" class="plane-switch"></li>
+            <li data-order="4" class="plane-switch"></li>
+            <svg class="" id="pointer" width="26px" height="27px" viewBox="0 0 16 17" version="1.1"
+                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g transform="translate(-302.000000, -93.000000)">
+                        <g id="pointinghand" transform="translate(302.000000, 93.000000)">
+                            <path
+                                d="M3.3315,12.3799 C3.0475,12.0209 2.7025,11.2869 2.0885,10.3959 C1.7405,9.8919 0.8775,8.9429 0.6205,8.4609 C0.3975,8.0349 0.4215,7.8439 0.4745,7.4909 C0.5685,6.8629 1.2125,6.3739 1.8995,6.4399 C2.4185,6.4889 2.8585,6.8319 3.2545,7.1559 C3.4935,7.3509 3.7875,7.7299 3.9645,7.9439 C4.1275,8.1399 4.1675,8.2209 4.3415,8.4529 C4.5715,8.7599 4.6435,8.9119 4.5555,8.5739 C4.4845,8.0779 4.3685,7.2309 4.2005,6.4819 C4.0725,5.9139 4.0415,5.8249 3.9195,5.3889 C3.7905,4.9249 3.7245,4.5999 3.6035,4.1079 C3.5195,3.7599 3.3685,3.0489 3.3275,2.6489 C3.2705,2.1019 3.2405,1.2099 3.5915,0.7999 C3.8665,0.4789 4.4975,0.3819 4.8885,0.5799 C5.4005,0.8389 5.6915,1.5829 5.8245,1.8799 C6.0635,2.4139 6.2115,3.0309 6.3405,3.8409 C6.5045,4.8719 6.8065,6.3029 6.8165,6.6039 C6.8405,6.2349 6.7485,5.4579 6.8125,5.1039 C6.8705,4.7829 7.1405,4.4099 7.4785,4.3089 C7.7645,4.2239 8.0995,4.1929 8.3945,4.2539 C8.7075,4.3179 9.0375,4.5419 9.1605,4.7529 C9.5225,5.3769 9.5295,6.6519 9.5445,6.5839 C9.6305,6.2079 9.6155,5.3549 9.8285,4.9999 C9.9685,4.7659 10.3255,4.5549 10.5155,4.5209 C10.8095,4.4689 11.1705,4.4529 11.4795,4.5129 C11.7285,4.5619 12.0655,4.8579 12.1565,4.9999 C12.3745,5.3439 12.4985,6.3169 12.5355,6.6579 C12.5505,6.7989 12.6095,6.2659 12.8285,5.9219 C13.2345,5.2829 14.6715,5.1589 14.7265,6.5609 C14.7515,7.2149 14.7465,7.1849 14.7465,7.6249 C14.7465,8.1419 14.7345,8.4529 14.7065,8.8269 C14.6755,9.2269 14.5895,10.1309 14.4645,10.5689 C14.3785,10.8699 14.0935,11.5469 13.8125,11.9529 C13.8125,11.9529 12.7385,13.2029 12.6215,13.7659 C12.5035,14.3279 12.5425,14.3319 12.5195,14.7309 C12.4965,15.1289 12.6405,15.6529 12.6405,15.6529 C12.6405,15.6529 11.8385,15.7569 11.4065,15.6879 C11.0155,15.6249 10.5315,14.8469 10.4065,14.6089 C10.2345,14.2809 9.8675,14.3439 9.7245,14.5859 C9.4995,14.9689 9.0155,15.6559 8.6735,15.6989 C8.0055,15.7829 6.6195,15.7299 5.5345,15.7189 C5.5345,15.7189 5.7195,14.7079 5.3075,14.3609 C5.0025,14.1019 4.4775,13.5769 4.1635,13.3009 L3.3315,12.3799 Z"
+                                id="cursor" fill="#FFFFFF"></path>
+                            <path
+                                d="M3.3315,12.3799 C3.0475,12.0209 2.7025,11.2869 2.0885,10.3959 C1.7405,9.8919 0.8775,8.9429 0.6205,8.4609 C0.3975,8.0349 0.4215,7.8439 0.4745,7.4909 C0.5685,6.8629 1.2125,6.3739 1.8995,6.4399 C2.4185,6.4889 2.8585,6.8319 3.2545,7.1559 C3.4935,7.3509 3.7875,7.7299 3.9645,7.9439 C4.1275,8.1399 4.1675,8.2209 4.3415,8.4529 C4.5715,8.7599 4.6435,8.9119 4.5555,8.5739 C4.4845,8.0779 4.3685,7.2309 4.2005,6.4819 C4.0725,5.9139 4.0415,5.8249 3.9195,5.3889 C3.7905,4.9249 3.7245,4.5999 3.6035,4.1079 C3.5195,3.7599 3.3685,3.0489 3.3275,2.6489 C3.2705,2.1019 3.2405,1.2099 3.5915,0.7999 C3.8665,0.4789 4.4975,0.3819 4.8885,0.5799 C5.4005,0.8389 5.6915,1.5829 5.8245,1.8799 C6.0635,2.4139 6.2115,3.0309 6.3405,3.8409 C6.5045,4.8719 6.8065,6.3029 6.8165,6.6039 C6.8405,6.2349 6.7485,5.4579 6.8125,5.1039 C6.8705,4.7829 7.1405,4.4099 7.4785,4.3089 C7.7645,4.2239 8.0995,4.1929 8.3945,4.2539 C8.7075,4.3179 9.0375,4.5419 9.1605,4.7529 C9.5225,5.3769 9.5295,6.6519 9.5445,6.5839 C9.6305,6.2079 9.6155,5.3549 9.8285,4.9999 C9.9685,4.7659 10.3255,4.5549 10.5155,4.5209 C10.8095,4.4689 11.1705,4.4529 11.4795,4.5129 C11.7285,4.5619 12.0655,4.8579 12.1565,4.9999 C12.3745,5.3439 12.4985,6.3169 12.5355,6.6579 C12.5505,6.7989 12.6095,6.2659 12.8285,5.9219 C13.2345,5.2829 14.6715,5.1589 14.7265,6.5609 C14.7515,7.2149 14.7465,7.1849 14.7465,7.6249 C14.7465,8.1419 14.7345,8.4529 14.7065,8.8269 C14.6755,9.2269 14.5895,10.1309 14.4645,10.5689 C14.3785,10.8699 14.0935,11.5469 13.8125,11.9529 C13.8125,11.9529 12.7385,13.2029 12.6215,13.7659 C12.5035,14.3279 12.5425,14.3319 12.5195,14.7309 C12.4965,15.1289 12.6405,15.6529 12.6405,15.6529 C12.6405,15.6529 11.8385,15.7569 11.4065,15.6879 C11.0155,15.6249 10.5315,14.8469 10.4065,14.6089 C10.2345,14.2809 9.8675,14.3439 9.7245,14.5859 C9.4995,14.9689 9.0155,15.6559 8.6735,15.6989 C8.0055,15.7829 6.6195,15.7299 5.5345,15.7189 C5.5345,15.7189 5.7195,14.7079 5.3075,14.3609 C5.0025,14.1019 4.4775,13.5769 4.1635,13.3009 L3.3315,12.3799 L3.3315,12.3799 Z"
+                                id="cursor" stroke="#000000" stroke-width="0.75" stroke-linecap="round"
+                                stroke-linejoin="round">
+                            </path>
+                            <path d="M11.5664,12.7344 L11.5664,9.2754" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                            <path d="M9.5508,12.7461 L9.5348,9.2731" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                            <path d="M7.5547,9.3047 L7.5757,12.7307" id="cursor" stroke="#000000" stroke-width="0.75"
+                                stroke-linecap="round"></path>
+                        </g>
+                    </g>
+                </g>
+            </svg>
+        </ul>
+        <span id="planebtn-hover"></span>
+        <div data-visible="permanent" class="hidenPlaneBtn" id="btnPlane-header">
+            <svg viewBox="0 0 50 50" id="plane-next-btn">
+                <path d="M 0 50 L 50 50 Q 39 48 38 40 C 38 24 12 24 12 40 Q 11 48 0 50" fill="#FFFFFF"></path>
+                <path id="btn-arrow" d="M 30 30 L 35 35 L 40 30" fill="none" stroke="#000000"></path>
+            </svg>
+        </div>
+    </div>
+    <!-- <header style="display: flex;"> -->
+    <header class="hiden">
         <nav>
             <div id="nav-content">
                 <ul class="nav-list">
@@ -75,7 +145,7 @@
             </ul>
         </div>
     </header>
-    <main>
+    <main class="dn">
         <!-- <h2>Our Partners</h2> -->
         <div class="logos-slider-box">
             <div class="logos-slider"></div>
@@ -83,9 +153,18 @@
         <section class="some-blocks wrapper">
             <h2 class="section-heading">Our Partners</h2>
             <div class="some-blocks-paragraphs">
-                <p class="section-desc">Lorem ipsum dolor sit amet consectetur <strong>Airbus</strong> adipisicing elit. Quisquam totam, in porro veniam ab reprehenderit <strong>SAAB, Qatar, Boeing</strong> fuga aspernatur itaque voluptate animi atque ipsa accusantium rem, cumque perferendis deleniti necessitatibus officia sapiente.</p>
-                <p class="section-desc">Lorem ipsum dolor, <strong>Airbus</strong> sit amet consectetur adipisicing elit. Iusto dolorum voluptates quisquam <strong>Kasablanca, Korsica</strong> animi eos. Facilis similique minima eligendi non, quibusdam nulla architecto quis assumenda <strong>Madyar Airforce</strong> perspiciatis aspernatur corrupti recusandae asperiores repellendus!</p>
-                <p class="section-desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus amet architecto voluptatem <strong>American Airlines, Singapore Airlines</strong> consequuntur sunt porro earum veniam explicabo aut magni dolores vel officia temporibus tempora, sint culpa molestias provident deserunt.</p>
+                <p class="section-desc">Lorem ipsum dolor sit amet consectetur <strong>Airbus</strong> adipisicing elit.
+                    Quisquam totam, in porro veniam ab reprehenderit <strong>SAAB, Qatar, Boeing</strong> fuga
+                    aspernatur itaque voluptate animi atque ipsa accusantium rem, cumque perferendis deleniti
+                    necessitatibus officia sapiente.</p>
+                <p class="section-desc">Lorem ipsum dolor, <strong>Airbus</strong> sit amet consectetur adipisicing
+                    elit. Iusto dolorum voluptates quisquam <strong>Kasablanca, Korsica</strong> animi eos. Facilis
+                    similique minima eligendi non, quibusdam nulla architecto quis assumenda <strong>Madyar
+                        Airforce</strong> perspiciatis aspernatur corrupti recusandae asperiores repellendus!</p>
+                <p class="section-desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus amet
+                    architecto voluptatem <strong>American Airlines, Singapore Airlines</strong> consequuntur sunt porro
+                    earum veniam explicabo aut magni dolores vel officia temporibus tempora, sint culpa molestias
+                    provident deserunt.</p>
             </div>
             <hr class="hr-150">
             <div class="text-block">
@@ -96,50 +175,85 @@
                     <span class="text-block-img"></span>
                     <figcaption class="text-block-card-info">
                         <h3>Aviations</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi, vel, cum aliquid dicta numquam vero mollitia, officia voluptas perspiciatis quam rerum! Placeat saepe perspiciatis expedita quas tempora labore voluptas quia.</p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi, vel, cum aliquid dicta
+                            numquam vero mollitia, officia voluptas perspiciatis quam rerum! Placeat saepe perspiciatis
+                            expedita quas tempora labore voluptas quia.</p>
                     </figcaption>
                 </figure>
                 <figure class="text-block-card treti">
                     <span class="text-block-img"></span>
                     <figcaption class="text-block-card-info">
                         <h3>Contract</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque rem maxime consequatur deleniti odio. Sed repudiandae totam modi? Incidunt ex veniam quia harum quod sint debitis nulla id culpa fuga.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque rem maxime consequatur
+                            deleniti odio. Sed repudiandae totam modi? Incidunt ex veniam quia harum quod sint debitis
+                            nulla id culpa fuga.</p>
                     </figcaption>
                 </figure>
             </div>
             <ul class="accordeon">
                 <li class="accordeon-item">
                     <span class="accordeon-heading">Our Aircraft<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
                 <li class="accordeon-item">
                     <span class="accordeon-heading">Flight Theory<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
                 <li class="accordeon-item">
                     <span class="accordeon-heading">Contract Terms<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
                 <li class="accordeon-item">
                     <span class="accordeon-heading">Flight Practice<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
                 <li class="accordeon-item">
                     <span class="accordeon-heading">Aviation Basics<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
                 <li class="accordeon-item">
                     <span class="accordeon-heading">FAQ<span class="accordeon-btn"></span></span>
-                    
-                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
+
+                    <p class="accordeon-caption dn">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Perspiciatis, corrupti labore debitis amet ad recusandae tempora? Itaque, amet similique. Sunt
+                        deleniti porro vero modi saepe id nesciunt mollitia, temporibus velit?</p>
                 </li>
-                
             </ul>
+            <hr class="hr-150">
+        </section>
+        <section class="wrapper">
+            <h2 class="section-heading">Contracts & Propositions</h2>
+            <p class="section-desc">Lorem ipsum dolor sit amet consectetur <strong>Airbus</strong> adipisicing elit.
+                Quisquam totam, in porro veniam ab reprehenderit <strong>SAAB, Qatar, Boeing</strong> fuga
+                aspernatur itaque voluptate animi atque ipsa accusantium rem, cumque perferendis deleniti
+                necessitatibus officia sapiente.</p>
+            <!-- <div class="propositons">
+                <figure class="prop-card">
+                    <div class="prop-card-image"></div>
+                    <figcaption class="prop-info">
+                        <p>Lorem ipsum dolor sit amet consectetur <strong>Airbus</strong>
+                            adipisicing elit.
+                            Quisquam totam, in porro veniam ab reprehenderit <strong>SAAB, Qatar, Boeing</strong> fuga
+                            aspernatur itaque voluptate animi atque ipsa accusantium rem, cumque perferendis deleniti
+                            necessitatibus officia sapiente.</p>
+                    </figcaption>
+                </figure>
+            </div> -->
         </section>
     </main>
     <footer></footer>
