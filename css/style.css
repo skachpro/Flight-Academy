@@ -7,15 +7,12 @@ body {
   font-family: "Inter";
   overflow-x: hidden;
   max-width: 100vw;
-  /* height: 200vh; */
   background: #fff;
-  /* max-height: 100vh; */
 }
 
 header {
   display: none;
   position: relative;
-  /* background-image: linear-gradient(-20deg, rgba(0, 199, 255, .5) -20%, #fff 50%); */
   width: 100%;
   height: 100vh;
   opacity: 1;
@@ -88,8 +85,6 @@ header {
   position: fixed;
   top: 50%;
   left: 50%;
-  /* width: 200px;
-  height: 500px; */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -100,7 +95,6 @@ header {
 
 #full-screen-question {
   position: fixed;
-  /* display: flex; */
   display: none;
   justify-content: center;
   flex-direction: column;
@@ -132,7 +126,6 @@ header {
   font-size: 14px;
   background-size: 200%;
   background-position: 0 0;
-  /* font-weight: bold; */
   background-image: linear-gradient(90deg, #000 0%, #000 50%, #fff 50%, #fff 100%);
   text-transform: uppercase;
   cursor: pointer;
@@ -232,7 +225,6 @@ nav {
   justify-content: space-between;
   padding: 15px 10px;
   align-items: center;
-  /* background-color: rgba(0, 199, 255, .3); */
   background-color: rgba(255, 255, 255, .3);
   backdrop-filter: blur(4px);
   z-index: 1000;
@@ -268,7 +260,6 @@ nav {
   position: absolute;
   width: calc(100% + 5px);
   height: calc(100% + 30px);
-  /* background: #000; */
   top: -15px;
   left: -2.5px;
   cursor: pointer;
@@ -310,7 +301,6 @@ nav {
   overflow: hidden;
   background: RGBA(0, 199, 255, 1);
   transition: 3s;
-  /* background: linear-gradient(0deg, rgba(0, 199, 255, 1) 0%, rgba(255, 255, 255, 1) 100%);   */
 }
 
 #logo-cutscene .logo {
@@ -373,7 +363,6 @@ nav {
 .plane-switch--checked {
   background: rgba(0, 199, 255, .5);
   border: 2px solid #fff;
-  /* backdrop-filter: blur(2px); */
   box-sizing: border-box;
   transform: scale(2);
 }
@@ -403,10 +392,6 @@ nav {
   40% {
     transform: rotate(0deg) translate(0, 150%);
   }
-
-  /* 80% {
-    transform: rotate(-10deg) translate(10%, 50%);
-  } */
   100% {
     transform: rotate(-60deg) scale(5) translate(10%, -150%);
   }
@@ -437,21 +422,6 @@ nav {
   z-index: 3;
   transition: .3s;
 }
-
-/* #btnPlane-header::before {
-  position: absolute;
-  content: "";
-  left: 50%;
-  top: 50%;
-  border: 3px solid #000;
-  width: 10px;
-  height: 10px;
-  border-left: none;
-  border-bottom: none;
-  transform: translate(-50%, -50%) rotate(135deg);
-  z-index: 1;
-  cursor: pointer;
-} */
 
 #planebtn-hover {
   position: absolute;
@@ -488,32 +458,6 @@ nav {
   transform: translate(-10px, -17px);
   cursor: pointer;
 }
-
-/* #btnPlane-header span:not(.main-elem-btn) {
-  position: relative;
-  width: 25%;
-  height: 50%;
-} */
-/* 
-#btnPlane-header .main-elem-btn {
-  width: 80%;
-  height: 100%;
-  border-radius: 50% 50% 0 0;
-} */
-
-/* #btnPlane-header .main-elem-btn::after {
-  position: absolute;
-  content: "";
-  left: 50%;
-  top: 50%;
-  width: 15px;
-  height: 15px;
-  border: 3px solid #000;
-  border-left: none;
-  border-bottom: none;
-  transform: translate(-50%, -50%) rotate(135deg);
-} */
-
 
 .plane-hiden-scene {
   left: -100%;
@@ -603,7 +547,6 @@ nav {
   border-radius: 20px;
   padding: 15px 30px;
   overflow: hidden;
-  /* box-sizing: border-box; */
   background: rgba(0, 199, 255, .8);
   backdrop-filter: blur(3px);
   transform: translateX(-50%);
@@ -620,18 +563,6 @@ nav:hover .nav-list {
 
 
 #nav-content {
-  /* position: fixed;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  left: 50%;
-  top: 20px;
-  width: 700px; */
-  /* padding: 15px 30px; */
-  /* border-radius: 40px;
-  background: rgba(0, 199, 255, 1);
-  transform: translateX(-50%);
-  transition: .3s; */
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -691,7 +622,6 @@ nav .logo {
   display: flex;
   justify-content: end;
   gap: 15px;
-  /*  width: auto; */
 }
 
 .nav-list-icons a {
@@ -717,7 +647,6 @@ nav .logo {
   width: 200px;
   height: 200px;
   background-position: 0px 0;
-  /* filter: drop-shadow(30px 10px 1px rgba(0, 199, 255, 1)); */
   background-size: cover;
   transition: 1s;
   z-index: 2;
@@ -753,8 +682,6 @@ nav .logo {
 
 
 .planes-circle {
-  /* width: 600px;
-    height: 600px; */
   list-style: none;
   animation: loop 50s linear infinite;
   transition: .3s;
@@ -785,21 +712,13 @@ nav .logo {
 }
 
 header {
-  /* display: flex !important; */
   justify-content: center;
   flex-direction: column;
   align-items: center;
   max-width: 100vw;
-  /* margin-left: -40%;  */
 }
 
 .header-content {
-  /* display: flex;
-  justify-content: space-between;
-  flex-direction: column;
-  align-items: start;
-  width: 80%;
-  height: 30%; */
   display: flex;
   justify-content: space-between;
   flex-direction: column;
@@ -807,7 +726,6 @@ header {
   left: 15px;
   top: 40%;
   height: 50%;
-  /* transform: translate(0, -50%); */
 }
 
 .header-content-image {
@@ -1043,7 +961,6 @@ main {
   padding: 0;
   margin: 0;
   border: 1px solid rgba(0, 199, 255, 1);
-  /* font-weight: bold; */
   overflow: hidden;
   transition: .3s;
   cursor: pointer;
@@ -1120,7 +1037,6 @@ main {
   justify-content: space-between;
   border: 1px solid rgba(0, 199, 255, 1);
   border-radius: 50px;
-  /* overflow: hidden; */
   gap: 40px;
   padding: 0;
   margin: 0;
@@ -1173,8 +1089,6 @@ main {
   top: 50%;
   width: 300%;
   height: 150%;
-  /* background-image: linear-gradient(#fff, #fff); */
-  /* background-size: 30px 30px; */
   mask-image: url(".././img/plane.svg");
   mask-size: 30px 30px;
   mask-repeat: space;
@@ -1215,10 +1129,6 @@ main {
 .prop-card-image:hover::after {
   transform: translate(-50%, -50%) rotate(-42deg) scale(1.1) !important;
 }
-
-/* .prop-card-image:hover {
-  width: 60%;
-  } */
 
 .prop-info {
   display: flex;
@@ -1306,7 +1216,6 @@ main {
 }
 
 .card-price {
-  /* border: 1px solid rgba(0, 199, 255, 1); */
   background: rgba(0, 199, 255, .09);
   padding: 10px 15px;
   border-radius: 25px;
@@ -1342,7 +1251,6 @@ main {
 .prop-cards-table {
   border-collapse: collapse;
   width: 100%;
-  /* border: 1px solid rgba(0, 199, 255, 1); */
   border-radius: 25px;
 }
 
@@ -1386,10 +1294,6 @@ main {
 .prop-cards-table tr td:last-child {
   border-right: none;
   text-align: right;
-}
-
-.prop-cards-table tr:last-child td {
-  /* border-bottom: none; */
 }
 
 .blok-s-formou {
@@ -1440,7 +1344,6 @@ main {
 #journey_form input#meno:focus,
 #journey_form input#email:focus {
   background: transparent;
-  /* outline: none; */
 }
 
 #journey_form input,
@@ -1541,7 +1444,6 @@ label[for="textarea"] {
   padding: 15px 30px;
   font-size: 24px;
   font-weight: bold;
-  /* text-transform: uppercase; */
   background-image: linear-gradient(90deg, #fff 50%, rgba(0, 199, 255, .7) 50%, rgba(0, 199, 255, .7) 100%);
   backdrop-filter: blur(10px);
   background-size: 200%;
@@ -1823,10 +1725,6 @@ footer {
     --radius: 250px
   }
 
-  /* #plane-circle-box {
-    right: -4%;
-  } */
-
   #plane-circle-box,
   .planes-circle {
     width: 520px;
@@ -1852,10 +1750,6 @@ footer {
   :root {
     --radius: 300px
   }
-
-  /* #plane-circle-box {
-    right: -4%;
-  } */
 
   #plane-circle-box,
   .planes-circle {
@@ -1966,7 +1860,6 @@ footer {
 
   .text-block {
     flex-wrap: wrap;
-    /* gap: 30px; */
   }
 
   .text-block-card-info h3 {
