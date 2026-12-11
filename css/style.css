@@ -618,28 +618,6 @@ nav:hover .nav-list {
   opacity: 1;
 }
 
-@media (max-width: 768px) {
-  nav:hover {
-    padding: 30px;
-    height: 170px !important;
-  }
-
-  nav:hover #nav-content {
-    width: 250px !important;
-    height: 170px !important;
-    flex-direction: column;
-    transition: opacity 1s;
-  }
-
-  nav:hover .nav-list {
-    opacity: 1;
-  }
-
-  .accordeon {
-    grid-template-columns: 1fr 1fr !important;
-  }
-}
-
 
 #nav-content {
   /* position: fixed;
@@ -773,106 +751,6 @@ nav .logo {
   width: calc(200px + 10%);
 }
 
-@media (min-width: 425px) {
-  #progress-bar {
-    left: 30px;
-  }
-}
-
-@media (min-width: 768px) {
-  :root {
-    --radius: 150px
-  }
-
-  #plane-circle-box,
-  .planes-circle {
-    width: 320px;
-    height: 320px;
-  }
-
-  #plane_in_circle {
-    width: 300px;
-    height: 300px;
-  }
-
-  #plane_in_circle:hover {
-    width: calc(300px + 10%);
-  }
-
-  #full-screen-question {
-    display: flex;
-  }
-
-  .header-content {
-    left: 10% !important;
-  }
-
-  .header-content-info {
-    width: 500px !important;
-  }
-
-}
-
-@media (min-width: 1024px) {
-  :root {
-    --radius: 250px
-  }
-
-  /* #plane-circle-box {
-    right: -4%;
-  } */
-
-  #plane-circle-box,
-  .planes-circle {
-    width: 520px;
-    height: 520px;
-  }
-
-  #plane_in_circle {
-    width: 500px;
-    height: 500px;
-  }
-
-  #plane_in_circle:hover {
-    width: calc(500px + 10%);
-  }
-
-  .planes-circle li {
-    width: 30px !important;
-    height: 30px !important;
-  }
-}
-
-@media (min-width: 1440px) {
-  :root {
-    --radius: 300px
-  }
-
-  /* #plane-circle-box {
-    right: -4%;
-  } */
-
-  #plane-circle-box,
-  .planes-circle {
-    width: 635px;
-    height: 635px;
-  }
-
-  #plane_in_circle {
-    width: 600px;
-    height: 600px;
-  }
-
-
-  #plane_in_circle:hover {
-    width: calc(600px + 10%);
-  }
-
-  .planes-circle li {
-    width: 50px !important;
-    height: 50px !important;
-  }
-}
 
 .planes-circle {
   /* width: 600px;
@@ -1148,70 +1026,8 @@ main {
   background-position: 0 50%;
 }
 
-@media (max-width: 1024px) {
-  .text-block-card-info h3 {
-    margin-bottom: 0;
-  }
-}
 
-@media (max-width: 768px) {
-  .text-block {
-    flex-wrap: wrap;
-    /* gap: 30px; */
-  }
 
-  .text-block-card-info h3 {
-    margin-bottom: 15px;
-  }
-
-  .text-block-card {
-    width: calc(50% - 15px)
-  }
-
-  .text-block-card.prvy {
-    height: 200px;
-    width: 100%;
-    margin-bottom: 30px;
-  }
-
-  .text-block-card.prvy .text-block-img {
-    background-position: center 30%;
-  }
-
-  .text-block-card.treti .text-block-img {
-    height: 70%;
-  }
-
-  .some-blocks-paragraphs {
-    flex-wrap: wrap;
-  }
-
-  .some-blocks-paragraphs .section-desc {
-    width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  .text-block {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .text-block-card {
-    width: 100% !important;
-  }
-
-  .text-block-card.prvy {
-    margin-bottom: 0;
-  }
-
-}
-
-@media (max-width: 425px) {
-  .accordeon {
-    grid-template-columns: 1fr !important;
-  }
-}
 
 .accordeon {
   display: grid;
@@ -1299,14 +1115,6 @@ main {
   gap: 20px;
 }
 
-@media (max-width: 768px) {
-  .prop-cards {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-}
-
 .prop-card {
   display: flex;
   justify-content: space-between;
@@ -1374,17 +1182,6 @@ main {
   transform: translate(-50%, -50%) rotate(-45deg);
 }
 
-@media (max-width: 425px) {
-
-  #ground-school::after,
-  #executive-pilot::after,
-  #elite-aviation::after,
-  #flight-pro::after,
-  #student-pilot::after {
-
-    transform: translate(-50%, -50%) rotate(-15deg);
-  }
-}
 
 #ground-school::after {
   background-image: linear-gradient(rgba(0, 199, 255, 1), rgba(0, 199, 255, 1));
@@ -1569,25 +1366,6 @@ main {
   font-style: italic;
 }
 
-@media (max-width: 425px) {
-  .prop-cards-table th {
-    font-size: 18px;
-  }
-
-  .prop-cards-table th,
-  .prop-cards-table td {
-    font-size: 14px;
-  }
-
-
-  .wrapper {
-    width: 90%;
-  }
-
-  .prop-info-heading {
-    margin-bottom: 10px !important;
-  }
-}
 
 .prop-cards-table th,
 .prop-cards-table td {
@@ -1645,11 +1423,6 @@ main {
   align-items: start;
 }
 
-@media (max-width: 425px) {
-  #journey_form {
-    width: 100%;
-  }
-}
 
 #journey_form label {
   cursor: pointer;
@@ -1897,22 +1670,6 @@ footer {
   gap: 20px;
 }
 
-@media (max-width: 768px) {
-  
-  .footer-bottom {
-    grid-template-columns: 1fr;
-
-  }
-}
-
-@media (max-width: 425px) {
-  .footer-logo {
-    flex-wrap: wrap;
-  }
-  .footer-logo div {
-    font-size: 20vw !important;
-  }
-}
 
 .creator-link {
   text-decoration: none;
@@ -1960,15 +1717,6 @@ footer {
   transform: translateY(-50%);
 }
 
-@media (max-width: 425px) {
-
-  .heading-box hr,
-  .privacy-policy h2::after {
-    display: none;
-  }
-
-}
-
 .privacy-policy-list {
   list-style: none;
   padding: 0;
@@ -1993,31 +1741,7 @@ footer {
   gap: 10%;
 }
 
-@media (max-width: 1024px) {
-  .privacy-policy-content {
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-  }
-}
 
-@media (max-width: 768px) {
-  .privacy-policy-content {
-    grid-template-columns: 1fr;
-    gap: 50px;
-  }
-
-  .privacy-policy-big-text {
-    order: 1;
-  }
-
-  .privacy-policy-list {
-    order: 2;
-  }
-  
-  .section-desc {
-    width: 100%;
-  }
-}
 
 .privacy-policy-big-text {
   display: flex;
@@ -2053,4 +1777,256 @@ footer {
 
 .second-word {
   font-style: italic;
+}
+
+@media (min-width: 425px) {
+  #progress-bar {
+      left: 30px;
+    }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --radius: 150px
+  }
+
+  #plane-circle-box,
+  .planes-circle {
+    width: 320px;
+    height: 320px;
+  }
+
+  #plane_in_circle {
+    width: 300px;
+    height: 300px;
+  }
+
+  #plane_in_circle:hover {
+    width: calc(300px + 10%);
+  }
+
+  #full-screen-question {
+    display: flex;
+  }
+
+  .header-content {
+    left: 10% !important;
+  }
+
+  .header-content-info {
+    width: 500px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --radius: 250px
+  }
+
+  /* #plane-circle-box {
+    right: -4%;
+  } */
+
+  #plane-circle-box,
+  .planes-circle {
+    width: 520px;
+    height: 520px;
+  }
+
+  #plane_in_circle {
+    width: 500px;
+    height: 500px;
+  }
+
+  #plane_in_circle:hover {
+    width: calc(500px + 10%);
+  }
+
+  .planes-circle li {
+    width: 30px !important;
+    height: 30px !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --radius: 300px
+  }
+
+  /* #plane-circle-box {
+    right: -4%;
+  } */
+
+  #plane-circle-box,
+  .planes-circle {
+    width: 635px;
+    height: 635px;
+  }
+
+  #plane_in_circle {
+    width: 600px;
+    height: 600px;
+  }
+
+
+  #plane_in_circle:hover {
+    width: calc(600px + 10%);
+  }
+
+  .planes-circle li {
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
+
+@media (max-width: 425px) {
+  .heading-box hr,
+  .privacy-policy h2::after {
+    display: none;
+  }
+  .footer-logo {
+    flex-wrap: wrap;
+  }
+  .footer-logo div {
+    font-size: 20vw !important;
+  }
+  #journey_form {
+    width: 100%;
+  }
+  .prop-cards-table th {
+    font-size: 18px;
+  }
+
+  .prop-cards-table th,
+  .prop-cards-table td {
+    font-size: 14px;
+  }
+
+
+  .wrapper {
+    width: 90%;
+  }
+
+  .prop-info-heading {
+    margin-bottom: 10px !important;
+  }
+
+  #ground-school::after,
+  #executive-pilot::after,
+  #elite-aviation::after,
+  #flight-pro::after,
+  #student-pilot::after {
+
+    transform: translate(-50%, -50%) rotate(-15deg);
+  }  
+}
+
+@media (max-width: 768px) {
+  ul.accordeon {
+    grid-template-columns: 1fr !important;
+  }
+  .privacy-policy-content {
+    grid-template-columns: 1fr !important;
+    gap: 50px !important;
+  }
+
+  .privacy-policy-big-text {
+    order: 1;
+  }
+
+  .privacy-policy-list {
+    order: 2;
+  }
+  
+  .section-desc {
+    width: 100%;
+  }
+  .footer-bottom {
+    grid-template-columns: 1fr;
+
+  }
+
+  .prop-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .text-block {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .text-block-card {
+    width: 100% !important;
+  }
+
+  .text-block-card.prvy {
+    margin-bottom: 0;
+  }
+
+  .text-block {
+    flex-wrap: wrap;
+    /* gap: 30px; */
+  }
+
+  .text-block-card-info h3 {
+    margin-bottom: 15px;
+  }
+
+  .text-block-card {
+    width: calc(50% - 15px)
+  }
+
+  .text-block-card.prvy {
+    height: 200px;
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .text-block-card.prvy .text-block-img {
+    background-position: center 30%;
+  }
+
+  .text-block-card.treti .text-block-img {
+    height: 70%;
+  }
+
+  .some-blocks-paragraphs {
+    flex-wrap: wrap;
+  }
+
+  .some-blocks-paragraphs .section-desc {
+    width: 100%;
+  }
+
+  nav:hover {
+    padding: 30px;
+    height: 170px !important;
+  }
+
+  nav:hover #nav-content {
+    width: 250px !important;
+    height: 170px !important;
+    flex-direction: column;
+    transition: opacity 1s;
+  }
+
+  nav:hover .nav-list {
+    opacity: 1;
+  }
+
+  .accordeon {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .privacy-policy-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .text-block-card-info h3 {
+    margin-bottom: 0;
+  }
 }
