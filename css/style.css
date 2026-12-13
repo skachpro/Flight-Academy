@@ -1332,13 +1332,25 @@ main {
   cursor: pointer;
 }
 
-#journey_form input:not(#submit) {
-  border: 2px solid #fff;
+#journey_form input:not(#submit-btn), textarea {
+  color: #889599;
+}
+
+#journey_form input:not(#submit-btn):focus, textarea:focus {
   color: #fff;
+}
+
+#journey_form input:not(#submit-btn) {
+  border: 2px solid #fff;
+  /* color: #fff; */
   font-size: 16px;
   text-transform: uppercase;
   font-weight: bold;
   transition: .3s;
+}
+
+#journey_form input:not(#submit-btn).error {
+  border: 2px solid red;
 }
 
 #journey_form input#meno:focus,
@@ -1438,7 +1450,7 @@ label[for="textarea"] {
   transform: translate(calc(-50%), calc(-50% - 3px)) rotate(135deg);
 }
 
-#submit {
+#submit-btn {
   position: relative;
   width: 100%;
   padding: 15px 30px;
@@ -1454,7 +1466,7 @@ label[for="textarea"] {
   transition: 1s;
 }
 
-#submit:hover {
+#submit-btn:hover {
   background-position: 100% 0;
   color: #fff;
 }

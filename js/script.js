@@ -276,3 +276,33 @@ propInfoWindow.forEach(info => {
         }
     })
 })
+
+let form = document.querySelector("#journey_form")
+
+function validation (form) {
+    let result = true
+
+    let inputs = form.querySelectorAll(".form-input")
+    inputs.forEach(input => {
+        if (input.value === "" && input !== form.querySelector("textarea")) {
+            result = false
+            input.classList.add("error")
+        } else {
+            if (input.classList.contains("error")) {
+                input.classList.remove("error")
+            }
+        }
+    })
+
+    return result
+}
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault()
+    
+    if (!validation(form)) {
+        alert("Form not valid")
+    } else {
+        form.submit()
+    }
+})
