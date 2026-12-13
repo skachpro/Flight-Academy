@@ -1,4 +1,4 @@
-div, ul, p, span, li, a, body, main, header, footer {
+div, ul, p, span, li, a, body, main, header, footer, figure {
     padding: 0;
     margin: 0;
 }
@@ -12,7 +12,10 @@ body {
 }
 
 header {
-    border-bottom: 1px solid rgb(0, 199, 255);
+    /* border-bottom: 1px solid rgb(0, 199, 255); */
+    background-image: linear-gradient(rgba(0, 199, 255, 1) 10%, #fff 100%);
+    /* background-size: 150%; */
+    /* background-position: 0 bottom; */
     padding-bottom: 150px;
     box-sizing: border-box;
 }
@@ -135,13 +138,20 @@ nav {
 
 .header-content {
     width: 50%;
-    height: calc(50%);
+    background-color: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(15px);
+    padding: 0 30px 50px 30px;
 }
 
 .section-heading {
     font-size: calc(2.4rem);
     color: rgb(0, 199, 255);
     font-style: italic;
+}
+.header-content p,
+.header-content span,
+.header-content .section-heading {
+    color: #fff !important;
 }
 
 .section-subheading {
@@ -194,6 +204,7 @@ nav {
     width: 100%;
     height: 350px;
     padding: 30px 0;
+    margin-bottom: 50px;
     overflow-x: scroll;
 }
 
@@ -207,6 +218,29 @@ nav {
 
 .pribeh-timeline-box::-webkit-scrollbar {
     display: none;
+}
+
+.pribeh-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 150px;
+}
+
+.pribeh-table th, .pribeh-table td{
+    padding: 25px;
+}
+
+.pribeh-table td {
+    color: #4f4f4f;
+    border-bottom: 1px solid rgb(0, 199, 255);
+}
+
+.pribeh-table th {
+    background: rgb(0, 199, 255);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #fff;
+
 }
 
 .time-line-card {
@@ -417,4 +451,109 @@ footer {
     grid-template-columns: 1fr;
 
   }
+}
+
+.reviews .section-subheading {
+    margin-bottom: 50px;
+}
+
+.reviews-container {
+    height: 700px;
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    overflow: hidden;
+    gap: 20px;
+}
+
+.reviews-hidden-effect {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgb(255, 255, 255), rgba(255, 255, 255, .1) 15%, rgba(255, 255, 255, .1) 75%, rgb(255, 255, 255));
+    z-index: 2;
+}
+
+.reviews-column-content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+
+.reviews-column-content.down {
+    animation: scroll-cards-down 50s linear 1.5s infinite;
+}
+
+.reviews-column-content.down.copy {
+    top: calc(-100%);
+    
+}
+
+@keyframes scroll-cards-down {
+    from {
+
+    }
+    to {
+        transform: translateY(100%);
+    }
+}
+
+.reviews-column-content.up {
+    animation: scroll-cards-up 60s linear 1.5s infinite;
+}
+
+.reviews-column-content.up.copy {
+    top: calc(100%);
+}
+
+@keyframes scroll-cards-up {
+    from {
+
+    }
+    to {
+        transform: translateY(-100%);
+    }
+}
+
+.review-card-header {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.card-header-user {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.user-image {
+    display: inline-block;
+}
+
+.card-user-name {
+    font-size: 1.3rem;
+    color: #fff;
+}
+
+.card-header-stars ul {
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+}
+
+.review-card {
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+
+.review-cardcaption-text {
+    color: #fff;
 }
