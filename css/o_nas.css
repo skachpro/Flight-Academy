@@ -18,14 +18,16 @@ html {
 }
 
 body {
+    transition: 1.5s;
+    scroll-behavior: smooth;
+}
+
+
+body {
     font-family: "Inter";
 }
 
 header {
-    /* border-bottom: 1px solid rgb(0, 199, 255); */
-    /* background-image: linear-gradient(rgba(0, 199, 255, 1) 10%, #fff 100%); */
-    /* background-size: 150%; */
-    /* background-position: 0 bottom; */
     padding-bottom: 150px;
     box-sizing: border-box;
 }
@@ -225,6 +227,7 @@ nav {
 }
 
 .section-subheading {
+    font-size: 1.2rem;
     margin-bottom: 20px;
 }
 
