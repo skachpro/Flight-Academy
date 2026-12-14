@@ -19,9 +19,9 @@ let acceptFullBox = document.getElementById("full-screen-question"),
     planeSwitchBtns = document.querySelectorAll(".plane-switch"),
     k = 0.5, res, anim = false
 
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms)) //custom delay timer
 
-for (let btn of acceptFullScreenBtns) {
+for (let btn of acceptFullScreenBtns) { //full screen btns script
     btn.onclick = () => {
         if (btn.textContent === 'accept') {
             document.documentElement.requestFullscreen()
@@ -35,7 +35,7 @@ for (let btn of acceptFullScreenBtns) {
     }
 }
 
-const scrollLayout = (event) => {
+const scrollLayout = (event) => { //function for clouds movement
     let layoutRect = heroLayout.getBoundingClientRect(),
         progressBarHeight = Number(getComputedStyle(progress.parentElement).height.slice(0, -2)),
         heroHeight = Number(getComputedStyle(hero).height.slice(0, -2))
@@ -62,7 +62,7 @@ window.addEventListener('scroll', scrollLayout)
 let checkedSwitchBtn
 
 // console.log(123, getStartedBtn)
-function togglePlaneDomElem(prevoiousPlaneImg, animType, planeSwitchBtn = "", order) {
+function togglePlaneDomElem(prevoiousPlaneImg, animType, planeSwitchBtn = "", order) { //toggling planes by different ways
     prevoiousPlaneImg.remove()
     let newPlaneImg = prevoiousPlaneImg.cloneNode()
     if (animType === "scroll") {
@@ -86,7 +86,7 @@ function togglePlaneDomElem(prevoiousPlaneImg, animType, planeSwitchBtn = "", or
     }
 }
 
-getStartedBtn.onclick = function () {
+getStartedBtn.onclick = function () { //btn for enter the logo cutscene
     clouds.forEach((cloud) => {
         cloud.classList.add("hide-to-top")
     })
@@ -179,7 +179,7 @@ getStartedBtn.onclick = function () {
 }
 
 
-for (let planeSwitchBtn of planeSwitchBtns) {
+for (let planeSwitchBtn of planeSwitchBtns) { //switcher of plane images
     planeSwitchBtn.onclick = function () {
         if (!planeSwitchBtn.classList.contains("plane-switch--checked")) {
             let prevoiousPlaneImg = planesBox.querySelector("img")
@@ -196,7 +196,7 @@ for (let planeSwitchBtn of planeSwitchBtns) {
     }
 }
 
-let nexScreenAfterPlanesBtn = document.querySelector("#plane-next-btn")
+let nexScreenAfterPlanesBtn = document.querySelector("#plane-next-btn") //enter main page btn
 nexScreenAfterPlanesBtn.onclick = function () {
     // console.log(1)
     let plane = document.querySelector(".plane-scene-img")
@@ -218,7 +218,7 @@ nexScreenAfterPlanesBtn.onclick = function () {
     })
 }
 
-let planesCircle = document.querySelector(".planes-circle")
+let planesCircle = document.querySelector(".planes-circle") //input custom count of planes into the infinite function
 for (let y = 1; y <= 15; y++) {
     let li = document.createElement("li")
     li.dataset.i = y
@@ -232,7 +232,7 @@ planesIcons.forEach((icon) => {
 
 
 let logosSliderBox = document.querySelector(".logos-slider"),
-    logosList = ["aa.png", "airbus.webp", "boeing.webp", "qatar.webp", "saab.webp", "singapore.webp"]
+    logosList = ["aa.png", "airbus.webp", "boeing.webp", "qatar.webp", "saab.webp", "singapore.webp"] //content for infinite logos slider
 logosList.forEach((name) => {
     let span = document.createElement("span")
     span.className = "logos-slider-image"
@@ -277,6 +277,8 @@ propInfoWindow.forEach(info => {
     })
 })
 
+
+//form validation
 let form = document.querySelector("#journey_form")
 
 function validation (form) {
